@@ -22,9 +22,9 @@ Computer Science undergraduate with internship experience in **AI** and **Cybers
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| **[AI StegoShield](https://github.com/Krusheek/ai-stegoshield)** | Hybrid steganography defense platform combining 14-feature ML steganalysis (`RandomForest`), AES-256-GCM LSB encoding/decoding, EOF trailing-byte detection, adaptive retraining, and a tamper-evident SQLite SHA-256 hash-chained ledger (`8` passing `pytest` tests). | `Python` `Flask` `scikit-learn` `AES-256-GCM` `SQLite` |
-| **[FIREWS — Ransomware Early Warning System](https://github.com/Krusheek/firews-ransomware-monitor)** | Lightweight real-time file integrity monitor using Watchdog and SHA-256 baselines to flag suspicious extensions and rapid burst modifications, with dynamic threat levels, JSON incident reports, and optional Telegram alerts. | `Python` `Flask` `Watchdog` `SHA-256` `SQLite` |
-| **[Drone Detection & Tracking System](https://github.com/Krusheek/drone-detection-yolov8)** | Real-time object detection and tracking pipeline using Ultralytics YOLO (`YOLO_MODEL_PATH` supporting `yolov8n.pt`, `yolov10n.pt`, or custom drone weights) paired with OpenCV MOSSE tracking and live `x, y, w, h` coordinate output. | `Python` `YOLO` `OpenCV` `NumPy` |
+| **[AI StegoShield](https://github.com/YugendherR/ai-stegoshield)** | Hybrid steganography defense platform combining 14-feature ML steganalysis (`RandomForest`), AES-256-GCM LSB encoding/decoding, EOF trailing-byte detection, adaptive retraining, and a tamper-evident SQLite SHA-256 hash-chained ledger (`8` passing `pytest` tests). | `Python` `Flask` `scikit-learn` `AES-256-GCM` `SQLite` |
+| **[FIREWS — Ransomware Early Warning System](https://github.com/YugendherR/firews-ransomware-monitor)** | Lightweight real-time file integrity monitor using Watchdog and SHA-256 baselines to flag suspicious extensions and rapid burst modifications, with dynamic threat levels, JSON incident reports, and optional Telegram alerts. | `Python` `Flask` `Watchdog` `SHA-256` `SQLite` |
+| **[Drone Detection & Tracking System](https://github.com/YugendherR/drone-detection-yolov8)** | Real-time object detection and tracking pipeline using Ultralytics YOLO (`YOLO_MODEL_PATH` supporting `yolov8n.pt`, `yolov10n.pt`, or custom drone weights) paired with OpenCV MOSSE tracking and live `x, y, w, h` coordinate output. | `Python` `YOLO` `OpenCV` `NumPy` |
 
 ---
 
